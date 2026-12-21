@@ -17,3 +17,4 @@ Scans 100 common ports on a /24 network. Sleeping devices may be missed.
 
 ## Note
 Scan only networks you own or have permission to test.
+![alt text](image.png)
